@@ -1,0 +1,14 @@
+.DS_Store
+
+# Local environment and credentials
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+/backend/src/main/resources/application.properties
+
+# Local editor and review files
+/.vscode/
+/repomind-*.patch
